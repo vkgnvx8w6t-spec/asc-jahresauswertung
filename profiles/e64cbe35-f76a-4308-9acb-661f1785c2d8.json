@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "77",
+  "revision": "78",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -424,9 +424,9 @@
         }
       },
       "2026": {
-        "countMode": "quality",
+        "countMode": "meet",
         "gender": "male",
-        "standardCountMode": "all",
+        "standardCountMode": "meet",
         "qualificationWindow": "season",
         "rulesOld": {
           "progressive": false,
