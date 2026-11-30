@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "72",
+  "revision": "73",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -328,7 +328,7 @@
         ]
       },
       "bestlistsTeamEstimates": false,
-      "bestlistsTeamScenario": "average"
+      "bestlistsTeamScenario": "best"
     },
     "years": {
       "2022": {
