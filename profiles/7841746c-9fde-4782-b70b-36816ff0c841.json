@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "7841746c-9fde-4782-b70b-36816ff0c841",
-  "revision": "96",
+  "revision": "97",
   "label": "Gerät 7841746C",
   "settings": {
     "design": {
@@ -240,7 +240,7 @@
       "exportSort": "importance",
       "resultSort": "newest",
       "showExcludedResults": false,
-      "pointLevel": 10,
+      "pointLevel": 5,
       "statisticsProofsOpen": true,
       "bestlistsAges": [
         "MU20"
