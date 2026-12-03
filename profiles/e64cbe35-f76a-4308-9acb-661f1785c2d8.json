@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "88",
+  "revision": "89",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -332,7 +332,7 @@
     },
     "years": {
       "2021": {
-        "countMode": "meet",
+        "countMode": "all",
         "rules": {
           "progressive": true,
           "qualification": true,
@@ -342,7 +342,7 @@
           "teamReduction": false
         },
         "teamFactor": 0.5,
-        "model": "v2",
+        "model": "old",
         "daily": false,
         "groups": [
           "U16",
@@ -350,7 +350,7 @@
           "U20"
         ],
         "gender": "male",
-        "standardCountMode": "meet",
+        "standardCountMode": "all",
         "qualificationWindow": "season",
         "rulesOld": {
           "progressive": false,
