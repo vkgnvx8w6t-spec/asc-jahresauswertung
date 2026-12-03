@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "138",
+  "revision": "139",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -492,7 +492,7 @@
         "standardCountMode": "meet",
         "qualificationWindow": "season",
         "rulesOld": {
-          "progressive": true,
+          "progressive": false,
           "qualification": false,
           "multipleDaily": false,
           "samePerformance": false,
@@ -500,7 +500,7 @@
           "teamReduction": false
         },
         "model": "old",
-        "teamFactor": 0.25,
+        "teamFactor": 0.5,
         "groups": [
           "U16",
           "U18",
@@ -510,7 +510,7 @@
         "rules": {
           "progressive": true,
           "qualification": true,
-          "multipleDaily": false,
+          "multipleDaily": true,
           "samePerformance": true,
           "includePartial": false,
           "teamReduction": false
