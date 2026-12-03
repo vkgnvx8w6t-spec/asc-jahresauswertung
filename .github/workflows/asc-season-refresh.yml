@@ -22,13 +22,15 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Python-Bibliotheken installieren
-        run: python3 -m pip install --disable-pip-version-check 'cryptography>=46,<47' 'beautifulsoup4>=4.13,<5' 'lxml>=6,<7' 'requests>=2.32,<3' 'pypdf>=6,<7'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/asc-python"
+          "$RUNNER_TEMP/asc-python/bin/python" -m pip install --disable-pip-version-check 'cryptography>=46,<47' 'beautifulsoup4>=4.13,<5' 'lxml>=6,<7' 'requests>=2.32,<3' 'pypdf>=6,<7'
       - name: Verschlüsselten Saisonimport laden
         env:
           ASC_WORKER_KEY: ${{ secrets.ASC_SEASON_WORKER_KEY }}
         shell: bash
         run: |
-          python3 - <<'PY'
+          "$RUNNER_TEMP/asc-python/bin/python" - <<'PY'
           import io, os, zipfile
           from pathlib import Path
           from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -45,4 +47,4 @@ jobs:
         run: |
           args=(--repo "$GITHUB_WORKSPACE")
           if [[ "$GITHUB_EVENT_NAME" != schedule ]]; then args+=(--force); fi
-          python3 "$RUNNER_TEMP/asc-collector/work/cloud_season_job.py" "${args[@]}"
+          "$RUNNER_TEMP/asc-python/bin/python" "$RUNNER_TEMP/asc-collector/work/cloud_season_job.py" "${args[@]}"
