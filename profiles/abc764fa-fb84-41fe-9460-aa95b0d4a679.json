@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "abc764fa-fb84-41fe-9460-aa95b0d4a679",
-  "revision": "62",
+  "revision": "63",
   "label": "Gerät ABC764FA",
   "settings": {
     "design": {
@@ -360,7 +360,7 @@
         "qualificationWindow": "season",
         "standardCountMode": "meet",
         "rulesOld": {
-          "progressive": true,
+          "progressive": false,
           "qualification": false,
           "multipleDaily": false,
           "samePerformance": false,
