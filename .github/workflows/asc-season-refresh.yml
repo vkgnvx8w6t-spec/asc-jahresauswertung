@@ -1,0 +1,48 @@
+name: ASC Jahresdaten aktualisieren
+
+on:
+  schedule:
+    - cron: '17 7 * * *'
+      timezone: Europe/Berlin
+  workflow_dispatch:
+  repository_dispatch:
+    types: [asc-season-refresh]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: asc-season-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Python-Bibliotheken installieren
+        run: python3 -m pip install --disable-pip-version-check 'cryptography>=46,<47' 'beautifulsoup4>=4.13,<5' 'lxml>=6,<7' 'requests>=2.32,<3' 'pypdf>=6,<7'
+      - name: Verschlüsselten Saisonimport laden
+        env:
+          ASC_WORKER_KEY: ${{ secrets.ASC_SEASON_WORKER_KEY }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import io, os, zipfile
+          from pathlib import Path
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+          value = os.environ.get('ASC_WORKER_KEY', '')
+          if len(value) != 64:
+              raise SystemExit('Repository-Secret ASC_SEASON_WORKER_KEY fehlt.')
+          packed = Path('releases/season-worker.asc').read_bytes()
+          clear = AESGCM(bytes.fromhex(value)).decrypt(packed[:12], packed[12:], b'asc-season-cloud-v1')
+          with zipfile.ZipFile(io.BytesIO(clear)) as archive:
+              archive.extractall(Path(os.environ['RUNNER_TEMP']) / 'asc-collector')
+          PY
+      - name: Neue Wettkampfergebnisse veröffentlichen
+        shell: bash
+        run: |
+          args=(--repo "$GITHUB_WORKSPACE")
+          if [[ "$GITHUB_EVENT_NAME" != schedule ]]; then args+=(--force); fi
+          python3 "$RUNNER_TEMP/asc-collector/work/cloud_season_job.py" "${args[@]}"
