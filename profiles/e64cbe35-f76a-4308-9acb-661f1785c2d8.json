@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "121",
+  "revision": "122",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -240,7 +240,7 @@
       "exportSort": "importance",
       "resultSort": "importance",
       "showExcludedResults": false,
-      "pointLevel": 10,
+      "pointLevel": 5,
       "statisticsProofsOpen": true,
       "bestlistsAges": [
         "MU20",
