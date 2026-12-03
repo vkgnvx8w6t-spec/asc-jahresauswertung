@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "abc764fa-fb84-41fe-9460-aa95b0d4a679",
-  "revision": "59",
+  "revision": "60",
   "label": "Gerät ABC764FA",
   "settings": {
     "design": {
@@ -240,7 +240,7 @@
       "exportSort": "importance",
       "resultSort": "importance",
       "showExcludedResults": false,
-      "pointLevel": 10,
+      "pointLevel": 1,
       "statisticsProofsOpen": true,
       "bestlistsAges": [
         "MU18"
