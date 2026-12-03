@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "abc764fa-fb84-41fe-9460-aa95b0d4a679",
-  "revision": "42",
+  "revision": "43",
   "label": "Gerät ABC764FA",
   "settings": {
     "design": {
@@ -358,7 +358,7 @@
       "2026": {
         "model": "old",
         "qualificationWindow": "season",
-        "standardCountMode": "all",
+        "standardCountMode": "meet",
         "rulesOld": {
           "progressive": false,
           "qualification": false,
@@ -384,7 +384,7 @@
           "teamReduction": false
         },
         "gender": "male",
-        "countMode": "all"
+        "countMode": "meet"
       }
     }
   },
