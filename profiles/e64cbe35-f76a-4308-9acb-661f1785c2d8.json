@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "148",
+  "revision": "149",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -338,9 +338,39 @@
       "bestlistsTeamScenario": "best",
       "bestlistsRecordGender": "male",
       "bestlistsRecordAges": [
-        "MU20"
+        "F",
+        "M",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M30",
+        "M35",
+        "M40",
+        "M45",
+        "M50",
+        "M55",
+        "M60",
+        "M65",
+        "MU16",
+        "MU18",
+        "MU20",
+        "MU23",
+        "W12",
+        "W13",
+        "W14",
+        "W15",
+        "W30",
+        "W40",
+        "W45",
+        "W50",
+        "W55",
+        "WU16",
+        "WU18",
+        "WU20",
+        "WU23"
       ],
-      "bestlistsRecordAllAges": false
+      "bestlistsRecordAllAges": true
     },
     "years": {
       "2021": {
