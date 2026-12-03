@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "7841746c-9fde-4782-b70b-36816ff0c841",
-  "revision": "67",
+  "revision": "68",
   "label": "Gerät 7841746C",
   "settings": {
     "design": {
@@ -282,7 +282,8 @@
         }
       },
       "bestlistsStartgemeinschaft": false,
-      "bestlistsDiscipline": "100m"
+      "bestlistsDiscipline": "100m",
+      "bestlistsRecordGender": "female"
     },
     "years": {
       "2022": {
