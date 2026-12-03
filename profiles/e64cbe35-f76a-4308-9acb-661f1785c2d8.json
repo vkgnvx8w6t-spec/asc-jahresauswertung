@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "93",
+  "revision": "94",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -235,7 +235,7 @@
       "bestlistsMode": "stg-team",
       "bestlistsAge": "",
       "bestlistsGender": "male",
-      "year": 2026,
+      "year": 2025,
       "bestlistsStatus": "",
       "exportSort": "importance",
       "resultSort": "importance",
@@ -454,7 +454,7 @@
         }
       },
       "2025": {
-        "countMode": "meet",
+        "countMode": "day",
         "gender": "male",
         "qualificationWindow": "season",
         "rulesOld": {
@@ -465,7 +465,7 @@
           "includePartial": false,
           "teamReduction": false
         },
-        "model": "v2",
+        "model": "old",
         "teamFactor": 0.5,
         "groups": [
           "U14",
@@ -473,7 +473,7 @@
           "U18",
           "U20"
         ],
-        "daily": false,
+        "daily": true,
         "rules": {
           "progressive": true,
           "qualification": true,
@@ -481,7 +481,8 @@
           "samePerformance": true,
           "includePartial": false,
           "teamReduction": false
-        }
+        },
+        "standardCountMode": "day"
       },
       "2026": {
         "countMode": "quality",
