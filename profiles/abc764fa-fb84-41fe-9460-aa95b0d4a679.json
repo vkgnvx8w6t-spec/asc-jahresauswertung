@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "abc764fa-fb84-41fe-9460-aa95b0d4a679",
-  "revision": "37",
+  "revision": "38",
   "label": "Gerät ABC764FA",
   "settings": {
     "design": {
@@ -371,7 +371,8 @@
           "U14",
           "U16",
           "U18",
-          "U20"
+          "U20",
+          "Erwachsene"
         ],
         "daily": false,
         "teamFactor": 0.25,
