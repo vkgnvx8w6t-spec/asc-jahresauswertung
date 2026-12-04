@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "abc764fa-fb84-41fe-9460-aa95b0d4a679",
-  "revision": "92",
+  "revision": "93",
   "label": "Gerät ABC764FA",
   "settings": {
     "design": {
@@ -232,7 +232,7 @@
     },
     "workspace": {
       "view": "bestlists",
-      "bestlistsMode": "online",
+      "bestlistsMode": "records",
       "bestlistsAge": "",
       "bestlistsGender": "",
       "year": 2026,
@@ -293,7 +293,23 @@
       "bestlistsHistoricalInitialized": true,
       "bestlistsAllDefault431": true,
       "bestlistsMarkFilter": "all",
-      "bestlistsDiscipline": "all"
+      "bestlistsDiscipline": "all",
+      "bestlistsModeScopes": {
+        "online": {
+          "published": {
+            "scope": "custom",
+            "years": [
+              2026,
+              2025
+            ]
+          },
+          "all": {
+            "scope": "all",
+            "years": []
+          }
+        }
+      },
+      "bestlistsStartgemeinschaft": false
     },
     "years": {
       "2022": {
