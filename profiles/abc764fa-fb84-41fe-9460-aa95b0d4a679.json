@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "abc764fa-fb84-41fe-9460-aa95b0d4a679",
-  "revision": "91",
+  "revision": "92",
   "label": "Gerät ABC764FA",
   "settings": {
     "design": {
@@ -234,7 +234,7 @@
       "view": "bestlists",
       "bestlistsMode": "online",
       "bestlistsAge": "",
-      "bestlistsGender": "male",
+      "bestlistsGender": "",
       "year": 2026,
       "bestlistsStatus": "",
       "exportSort": "importance",
@@ -243,13 +243,45 @@
       "pointLevel": 1,
       "statisticsProofsOpen": true,
       "bestlistsAges": [
-        "MU18"
+        "F",
+        "M",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M30",
+        "M35",
+        "M40",
+        "M45",
+        "M50",
+        "M55",
+        "M60",
+        "M65",
+        "MU14",
+        "MU16",
+        "MU18",
+        "MU20",
+        "MU23",
+        "W12",
+        "W13",
+        "W14",
+        "W15",
+        "W30",
+        "W40",
+        "W45",
+        "W50",
+        "W55",
+        "WU14",
+        "WU16",
+        "WU18",
+        "WU20",
+        "WU23"
       ],
       "bestlistsScope": "all",
       "bestlistsYears": [],
       "bestlistsChangesOpen": true,
       "bestlistsBasis": "all",
-      "bestlistsAllAges": false,
+      "bestlistsAllAges": true,
       "bestlistsScopeInitialized": true,
       "bestlistsPublishedScope": "custom",
       "bestlistsPublishedYears": [
@@ -259,7 +291,9 @@
       "bestlistsAllScope": "all",
       "bestlistsAllYears": [],
       "bestlistsHistoricalInitialized": true,
-      "bestlistsAllDefault431": true
+      "bestlistsAllDefault431": true,
+      "bestlistsMarkFilter": "all",
+      "bestlistsDiscipline": "all"
     },
     "years": {
       "2022": {
