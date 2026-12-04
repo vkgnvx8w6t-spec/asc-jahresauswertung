@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "7841746c-9fde-4782-b70b-36816ff0c841",
-  "revision": "120",
+  "revision": "121",
   "label": "Gerät 7841746C",
   "settings": {
     "design": {
@@ -234,7 +234,7 @@
       "view": "bestlists",
       "bestlistsMode": "candidates",
       "bestlistsAge": "",
-      "bestlistsGender": "male",
+      "bestlistsGender": "",
       "year": 2026,
       "bestlistsStatus": "",
       "exportSort": "importance",
