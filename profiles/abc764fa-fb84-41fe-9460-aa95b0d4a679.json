@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "abc764fa-fb84-41fe-9460-aa95b0d4a679",
-  "revision": "98",
+  "revision": "99",
   "label": "Gerät ABC764FA",
   "settings": {
     "design": {
@@ -238,7 +238,7 @@
       "year": 2026,
       "bestlistsStatus": "",
       "exportSort": "importance",
-      "resultSort": "importance",
+      "resultSort": "points",
       "showExcludedResults": false,
       "pointLevel": 1,
       "statisticsProofsOpen": true,
