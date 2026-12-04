@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "abc764fa-fb84-41fe-9460-aa95b0d4a679",
-  "revision": "88",
+  "revision": "89",
   "label": "Gerät ABC764FA",
   "settings": {
     "design": {
@@ -358,14 +358,16 @@
       "2026": {
         "model": "old",
         "qualificationWindow": "season",
-        "standardCountMode": "meet",
+        "standardCountMode": "all",
         "rulesOld": {
           "progressive": false,
           "qualification": false,
           "multipleDaily": false,
           "samePerformance": false,
           "includePartial": false,
-          "teamReduction": false
+          "teamReduction": false,
+          "progressiveFactorAdjustment": true,
+          "compactPlacementPoints": true
         },
         "groups": [
           "U14",
@@ -384,7 +386,7 @@
           "teamReduction": false
         },
         "gender": "male",
-        "countMode": "meet"
+        "countMode": "all"
       }
     }
   },
