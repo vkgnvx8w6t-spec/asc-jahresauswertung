@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "165",
+  "revision": "166",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -370,7 +370,8 @@
         "WU20",
         "WU23"
       ],
-      "bestlistsRecordAllAges": true
+      "bestlistsRecordAllAges": true,
+      "allTimeNrwMedalTiePreference": "alexander|manassero-2007"
     },
     "years": {
       "2021": {
