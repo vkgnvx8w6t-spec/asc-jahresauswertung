@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "164",
+  "revision": "165",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -541,7 +541,7 @@
           "progressiveFactorAdjustment": true,
           "compactPlacementPoints": true
         },
-        "model": "v2",
+        "model": "old",
         "teamFactor": 0.5,
         "groups": [
           "U16",
