@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "75b5f24b-a4fc-4b93-ab79-0696f8cbb777",
-  "revision": "1",
+  "revision": "2",
   "label": "Gerät 75B5F24B",
   "settings": {
     "design": {
@@ -231,7 +231,7 @@
       }
     },
     "workspace": {
-      "view": "ranking",
+      "view": "statistics",
       "bestlistsMode": "online",
       "bestlistsAge": "",
       "bestlistsGender": "male",
