@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "75b5f24b-a4fc-4b93-ab79-0696f8cbb777",
-  "revision": "4",
+  "revision": "5",
   "label": "Gerät 75B5F24B",
   "settings": {
     "design": {
@@ -242,7 +242,7 @@
       "showExcludedResults": false,
       "pointLevel": 5,
       "bestlistsAges": [
-        "MU20"
+        "W14"
       ],
       "bestlistsBasis": "all",
       "bestlistsScope": "all",
@@ -253,7 +253,8 @@
       "bestlistsAllYears": [],
       "bestlistsScopeInitialized": true,
       "bestlistsHistoricalInitialized": true,
-      "bestlistsAllDefault431": true
+      "bestlistsAllDefault431": true,
+      "bestlistsAllAges": false
     },
     "years": {
       "2022": {
