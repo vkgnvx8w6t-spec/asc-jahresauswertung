@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "75b5f24b-a4fc-4b93-ab79-0696f8cbb777",
-  "revision": "3",
+  "revision": "4",
   "label": "Gerät 75B5F24B",
   "settings": {
     "design": {
@@ -234,7 +234,7 @@
       "view": "bestlists",
       "bestlistsMode": "online",
       "bestlistsAge": "",
-      "bestlistsGender": "male",
+      "bestlistsGender": "female",
       "year": 2026,
       "bestlistsStatus": "Vereinsrekord-Kandidat",
       "exportSort": "importance",
