@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "e64cbe35-f76a-4308-9acb-661f1785c2d8",
-  "revision": "169",
+  "revision": "170",
   "label": "Gerät E64CBE35",
   "settings": {
     "design": {
@@ -244,7 +244,25 @@
       "statisticsProofsOpen": true,
       "bestlistsAges": [
         "MU20",
-        "M"
+        "M",
+        "F",
+        "MU18",
+        "MU16",
+        "MU23",
+        "W12",
+        "W13",
+        "W14",
+        "W15",
+        "WU23",
+        "WU16",
+        "WU14",
+        "WU20",
+        "WU18",
+        "MU14",
+        "M13",
+        "M12",
+        "M14",
+        "M15"
       ],
       "bestlistsScope": "all",
       "bestlistsYears": [],
