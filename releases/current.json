@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "application": "asc-jahreswertung",
   "repository": "vkgnvx8w6t-spec/asc-jahresauswertung",
-  "release": "4.127",
+  "release": "4.128",
   "keyId": "24e1fe7496ac3b3b",
   "algorithm": "AES-256-GCM",
-  "nonce": "vZzXbd9gja3mX8qW",
-  "path": "patches/e950ee926d893ea31f18a168b4e8abb4121edffcb3e537b0536b7e79c92cb9b9.ascpatch",
-  "ciphertextSha256": "e950ee926d893ea31f18a168b4e8abb4121edffcb3e537b0536b7e79c92cb9b9",
-  "plaintextSha256": "109a2718b933d4b46eb5282d92b7ad2b0fb550bddae633bac78737ae0c5046cd",
-  "bytes": 784799,
-  "signature": "xZIBRb76xot4+HKbED2lubAYbBA0PivEpjxRGJqeIxydTv4Dny1MdxBazbFrfmbVT7CtRNWMNFNt5cVjIvYXCw=="
+  "nonce": "8teY3z6nsc2UvtVY",
+  "path": "patches/cefba063ce271943bf1700061955b3e7bb8ca505cf6e2ca601a7306ab1bdab12.ascpatch",
+  "ciphertextSha256": "cefba063ce271943bf1700061955b3e7bb8ca505cf6e2ca601a7306ab1bdab12",
+  "plaintextSha256": "26386bd7799ea3d499900d6d6cbf4929286bf3511291b2ba62d4683d6fd2bf55",
+  "bytes": 788113,
+  "signature": "i27uZPbQZZzDsPMMNjK4thSDd9YYuw/DUZqwFRnWSYDaKKYdqWysqhh2pfcp9R7JtkHdcmMg3bkp/R0+2ka6CQ=="
 }
