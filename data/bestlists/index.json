@@ -1,9 +1,9 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "years": {
     "2026": {
       "path": "data/bestlists/2026.json.gz",
-      "sha256": "6fbc82d08d88f4f47619a82925a0aa37bfc48ce8e803c859ec7f4e6e2370ed55"
+      "sha256": "5faffe4ec512a7bf1e89428db8b5d5b0381cd715b4595d75d7e8add780921f29"
     }
   }
 }
