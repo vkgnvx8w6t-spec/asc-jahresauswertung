@@ -3,8 +3,8 @@
   "years": {
     "2026": {
       "path": "data/2026.json.gz",
-      "sha256": "6697e024841cb437add801e6a83daf332369437755c76705c433fa99e9b85125",
-      "checkedDay": "2026-12-02"
+      "sha256": "f554d869f1b531c53773a940efebb515a40feb50822aee188016bd720bb6de7b",
+      "checkedDay": "2026-12-23"
     }
   }
 }
