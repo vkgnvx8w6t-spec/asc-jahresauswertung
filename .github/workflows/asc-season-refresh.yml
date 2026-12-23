@@ -23,26 +23,20 @@ jobs:
       TZ: Europe/Berlin
     steps:
       - name: Collector-Freigabe prüfen
-        id: enable
         env:
           ASC_WORKER_KEY: ${{ secrets.ASC_SEASON_WORKER_KEY }}
         shell: bash
         run: |
-          if [[ "$ASC_WORKER_KEY" =~ ^[a-fA-F0-9]{64}$ ]]; then
-            echo 'ready=true' >> "$GITHUB_OUTPUT"
-          else
-            echo 'ready=false' >> "$GITHUB_OUTPUT"
-            echo 'Der gehostete Collector wartet auf das Repository-Secret.'
+          if [[ ! "$ASC_WORKER_KEY" =~ ^[a-fA-F0-9]{64}$ ]]; then
+            echo '::error::Der Saisonabgleich benötigt das Repository-Secret ASC_SEASON_WORKER_KEY.'
+            exit 1
           fi
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        if: steps.enable.outputs.ready == 'true'
       - name: Python-Bibliotheken installieren
-        if: steps.enable.outputs.ready == 'true'
         run: |
           python3 -m venv "$RUNNER_TEMP/asc-python"
           "$RUNNER_TEMP/asc-python/bin/python" -m pip install --disable-pip-version-check 'cryptography>=46,<47' 'beautifulsoup4>=4.13,<5' 'lxml>=6,<7' 'requests>=2.32,<3' 'pypdf>=6,<7'
       - name: Verschlüsselten Saisonimport laden
-        if: steps.enable.outputs.ready == 'true'
         env:
           ASC_WORKER_KEY: ${{ secrets.ASC_SEASON_WORKER_KEY }}
         shell: bash
@@ -60,14 +54,12 @@ jobs:
               archive.extractall(Path(os.environ['RUNNER_TEMP']) / 'asc-collector')
           PY
       - name: Neue Wettkampfergebnisse veröffentlichen
-        if: steps.enable.outputs.ready == 'true'
         shell: bash
         run: |
           args=(--repo "$GITHUB_WORKSPACE")
           if [[ "$GITHUB_EVENT_NAME" != schedule ]]; then args+=(--force); fi
           "$RUNNER_TEMP/asc-python/bin/python" "$RUNNER_TEMP/asc-collector/work/cloud_season_job.py" "${args[@]}"
       - name: Gehosteten Abgleich für Geräte freigeben
-        if: steps.enable.outputs.ready == 'true'
         shell: bash
         run: |
           for attempt in 1 2 3; do
