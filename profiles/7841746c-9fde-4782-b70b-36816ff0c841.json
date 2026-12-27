@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "deviceId": "7841746c-9fde-4782-b70b-36816ff0c841",
-  "revision": "175",
+  "revision": "176",
   "label": "Gerät 7841746C",
   "settings": {
     "design": {
@@ -232,7 +232,7 @@
     },
     "workspace": {
       "view": "bestlists",
-      "bestlistsMode": "publication",
+      "bestlistsMode": "online",
       "bestlistsAge": "",
       "bestlistsGender": "",
       "year": 2026,
@@ -248,7 +248,7 @@
       "bestlistsScope": "all",
       "bestlistsYears": [],
       "bestlistsChangesOpen": true,
-      "bestlistsBasis": "all",
+      "bestlistsBasis": "published",
       "bestlistsAllAges": false,
       "bestlistsScopeInitialized": true,
       "bestlistsPublishedScope": "custom",
